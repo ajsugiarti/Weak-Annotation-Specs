@@ -1,6 +1,9 @@
 # Weak-Annotation-Specs
 Using weak annotation for deep learning training for specular reflection detection.
-This was published as part of [conference paper](https://link.springer.com/chapter/10.1007/978-3-032-11381-8_1)
+This work was published as part of [conference paper](https://link.springer.com/chapter/10.1007/978-3-032-11381-8_1)
+
+Please also check our newest BioSpecular [dataset] (https://zenodo.org/records/19002623).
+In this dataset, we provide lung tissue images with and without specular reflectios which were obtained using our specially designed probe. The weak annotation work was used to weakly annotate this dataset.
 
 ## Cite
 If you find this work useful, please cite using the following
