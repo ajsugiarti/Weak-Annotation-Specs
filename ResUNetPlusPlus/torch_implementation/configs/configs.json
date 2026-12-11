@@ -2,14 +2,14 @@
   "command": "train",
   "experiment_name": "kmeans_mask_512x512_exp1",
   "train":{
-    "image": "../EndoSRR-master/EndoRR_dataset/train/image",
-    "mask": "../EndoSRR-master/EndoRR_dataset/train/mask"},
+    "image": "../../../EndoSRR-master/EndoRR_dataset/train/image",
+    "mask": "../../../EndoSRR-master/EndoRR_dataset/train/mask"},
   "val":{
-    "image": "../EndoSRR-master/EndoRR_dataset/test/image",
-    "mask": "../EndoSRR-master/EndoRR_dataset/test/mask"},
+    "image": "../../../EndoSRR-master/EndoRR_dataset/test/image",
+    "mask": "../../../EndoSRR-master/EndoRR_dataset/test/mask"},
   "test":{
-    "image": "../EndoSRR-master/EndoRR_dataset/test/image",
-    "mask": "../EndoSRR-master/EndoRR_dataset/test/mask"},
+    "image": "../../../EndoSRR-master/EndoRR_dataset/test/image",
+    "mask": "../../../EndoSRR-master/EndoRR_dataset/test/mask"},
   "gpu": "0",
   "num_epochs": 1,
   "batch_size": 4,
