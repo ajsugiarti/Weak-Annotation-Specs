@@ -3,7 +3,18 @@ Using weak annotation for deep learning training for specular reflection detecti
 This work was published as part of [conference paper](https://link.springer.com/chapter/10.1007/978-3-032-11381-8_1)
 
 Please also check our newest BioSpecular [dataset](https://zenodo.org/records/19002623).
-In this dataset, we provide lung tissue images with and without specular reflectios which were obtained using our specially designed probe. The weak annotation work was used to weakly annotate this dataset.
+In this dataset, we provide lung tissue images with and without specular reflectios which were obtained using our specially designed probe. The weak annotation work was used to weakly annotate the Keyframe subdataset in this dataset. The weakly annotated keyframes was further used to finetune ResUNet++ to detect specular reflections in the rest of the BioSpecular dataset.
+
+
+## UPDATE ResUNet Checkpoint
+Checkpoints for ResUNet++ is provided in [the ckpt folder](ResUNetPlusPlus/resunet_torch_ckpt/).
+
+| ResUNet++ CKPT | Description |
+| --- | --- |
+| EndoSRR_mask_512x512_exp1 | Trained using provided annotation in EndoSRR. |
+| EndoSRR_Kmeans | Trained using EndoSRR data annotated with Kmeans clustering. |
+| EndoSRR_Histogram | Trained using EndoSRR data annotated with Histogram thresholding. |
+| Biospecular | Finetuned in Biospecular "Keyframes" dataset which was annotated using Kmeans clustering. |
 
 ## Cite
 If you find this work useful, please cite using the following
